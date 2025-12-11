@@ -1,0 +1,107 @@
+[
+  {
+    "index_type": "none",
+    "index_name": null,
+    "num_queries": 50,
+    "k": 10,
+    "avg_latency_ms": 21.98564,
+    "p50_latency_ms": 21.956000000000003,
+    "p95_latency_ms": 22.19115,
+    "p99_latency_ms": 22.25009,
+    "avg_estimated_cost": 22086.820000000003,
+    "avg_actual_cost": 21.98564,
+    "cost_estimation_error": -99.90045810125677,
+    "timestamp": "2025-12-10T23:13:47.197543",
+    "config_name": "Sequential Scan",
+    "index_build_time_s": 0,
+    "index_size": "N/A",
+    "recall_at_10": 1.0,
+    "params": null
+  },
+  {
+    "index_type": "hnsw",
+    "index_name": "idx_hnsw_1765426428",
+    "num_queries": 50,
+    "k": 10,
+    "avg_latency_ms": 11.49076,
+    "p50_latency_ms": 11.1165,
+    "p95_latency_ms": 13.964049999999995,
+    "p99_latency_ms": 18.473249999999986,
+    "avg_estimated_cost": 3162.8299999999995,
+    "avg_actual_cost": 11.49076,
+    "cost_estimation_error": -99.63669372049715,
+    "timestamp": "2025-12-10T23:16:09.283818",
+    "config_name": "HNSW (m=16)",
+    "index_build_time_s": 140.34833669662476,
+    "index_size": "98 MB",
+    "recall_at_10": 0.774,
+    "params": {
+      "m": 16,
+      "ef_construction": 64
+    }
+  },
+  {
+    "index_type": "hnsw",
+    "index_name": "idx_hnsw_1765426569",
+    "num_queries": 50,
+    "k": 10,
+    "avg_latency_ms": 21.0015,
+    "p50_latency_ms": 20.951,
+    "p95_latency_ms": 21.6894,
+    "p99_latency_ms": 22.964549999999996,
+    "avg_estimated_cost": 5236.91,
+    "avg_actual_cost": 21.0015,
+    "cost_estimation_error": -99.59897153092186,
+    "timestamp": "2025-12-10T23:32:36.035927",
+    "config_name": "HNSW (m=32)",
+    "index_build_time_s": 985.0406248569489,
+    "index_size": "101 MB",
+    "recall_at_10": 0.942,
+    "params": {
+      "m": 32,
+      "ef_construction": 128
+    }
+  },
+  {
+    "index_type": "ivfflat",
+    "index_name": "idx_ivfflat_1765427557",
+    "num_queries": 50,
+    "k": 10,
+    "avg_latency_ms": 6.01726,
+    "p50_latency_ms": 5.7585,
+    "p95_latency_ms": 9.34115,
+    "p99_latency_ms": 9.50358,
+    "avg_estimated_cost": 2564.47,
+    "avg_actual_cost": 6.01726,
+    "cost_estimation_error": -99.76536048384266,
+    "timestamp": "2025-12-10T23:32:46.302809",
+    "config_name": "IVFFlat (lists=100)",
+    "index_build_time_s": 8.818969011306763,
+    "index_size": "79 MB",
+    "recall_at_10": 0.372,
+    "params": {
+      "lists": 100
+    }
+  },
+  {
+    "index_type": "ivfflat",
+    "index_name": "idx_ivfflat_1765427566",
+    "num_queries": 50,
+    "k": 10,
+    "avg_latency_ms": 4.19292,
+    "p50_latency_ms": 3.8150000000000004,
+    "p95_latency_ms": 6.9404499999999985,
+    "p99_latency_ms": 8.072899999999997,
+    "avg_estimated_cost": 1297.5100000000002,
+    "avg_actual_cost": 4.19292,
+    "cost_estimation_error": -99.6768487333431,
+    "timestamp": "2025-12-10T23:32:59.254060",
+    "config_name": "IVFFlat (lists=200)",
+    "index_build_time_s": 12.37352967262268,
+    "index_size": "79 MB",
+    "recall_at_10": 0.258,
+    "params": {
+      "lists": 200
+    }
+  }
+]
